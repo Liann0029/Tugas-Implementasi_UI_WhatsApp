@@ -69,15 +69,15 @@ Selain widget bawaan Flutter, aplikasi ini juga menggunakan beberapa custom widg
 
 ### Home Page
 
-![hasil\_ui](screenshot/Screenshot%202026-05-19%20192452.png)
+![hasil_ui](screenshot/Screenshot%202026-05-19%20192452.png)
 
 ### Chat Detail Page
 
-![chat\_detail](screenshot/chat_detail.png)
+![chat_detail](screenshot/Screenshot%202026-05-19%20192524.png)
 
 ### Tampilan Tambahan
 
-![tambahan](screenshot/tampilan_tambahan.png)
+![tambahan](screenshot/Screenshot%202026-05-19%20192541.png)
 
 ---
 
@@ -91,11 +91,11 @@ Selain widget bawaan Flutter, aplikasi ini juga menggunakan beberapa custom widg
 
 ### Wireframe 2
 
-![wireframe2](wireframe/wireframe2.png)
+![wireframe2](wireframe/Screenshot%202026-05-19%20191649.png)
 
 ### Wireframe 3
 
-![wireframe3](wireframe/wireframe3.png)
+![wireframe3](wireframe/Screenshot%202026-05-19%20191716.png)
 
 ---
 
