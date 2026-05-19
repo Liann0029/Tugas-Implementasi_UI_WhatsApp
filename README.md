@@ -1,17 +1,112 @@
-# tugas
+# Laporan Tugas UI/UX Flutter — Aplikasi Chat UI
 
-A new Flutter project.
+<aside>
+📝
 
-## Getting Started
+Laporan tugas UI/UX Flutter — Aplikasi Chat UI (Pilihan A).
 
-This project is a starting point for a Flutter application.
+</aside>
 
-A few resources to get you started if this is your first Flutter project:
+## Identitas
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+* **Nama:** Muhammad Agus Yuliansyah
+* **NIM:** 2455201110014
+* **Pilihan:** A
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## Deskripsi singkat
+
+Pada tugas ini saya membuat tampilan aplikasi chat sederhana menggunakan Flutter.
+
+Aplikasi memiliki beberapa halaman utama seperti:
+
+1. **Home Page** — menampilkan daftar chat pengguna lengkap dengan pencarian dan filter chat.
+2. **Chat Detail Page** — menampilkan detail percakapan/chat antar pengguna.
+3. **Pembaruan Page** — menampilkan halaman pembaruan atau status pengguna.
+
+Aplikasi dibuat menggunakan widget-widget dasar Flutter dengan tampilan modern dan responsif agar nyaman digunakan pada berbagai ukuran layar.
+
+---
+
+## Widget yang digunakan
+
+* **Scaffold** — struktur utama halaman
+* **AppBar** — header aplikasi
+* **Column** — menyusun widget secara vertikal
+* **Row** — menyusun widget secara horizontal
+* **Container** — membungkus dan mengatur tampilan widget
+* **Padding** — memberikan jarak antar widget
+* **SizedBox** — memberi spasi kosong
+* **Text** — menampilkan teks
+* **Icon** — menampilkan ikon
+* **IconButton** — tombol berbentuk ikon
+* **Expanded** — mengatur ukuran widget agar fleksibel
+* **ListView.separated** — menampilkan daftar chat
+* **GestureDetector** — menangani interaksi tap dan long press
+* **Navigator** — perpindahan antar halaman
+* **MaterialPageRoute** — routing halaman
+* **BottomNavigationBar** — navigasi menu bawah
+* **TextEditingController** — mengelola input teks
+* **setState** — memperbarui tampilan secara dinamis
+* **MediaQuery** — membuat tampilan responsif
+* **HapticFeedback** — memberikan efek getar saat interaksi
+
+Selain widget bawaan Flutter, aplikasi ini juga menggunakan beberapa custom widget seperti:
+
+* **SearchBarWidget**
+* **FilterTabsWidget**
+* **ChatTile**
+* **BottomNavBar**
+* **RefreshingToast**
+* **MessageBubble**
+
+---
+
+## Screenshot
+
+> Tempelkan screenshot pada bagian-bagian berikut.
+
+### Home Page
+
+![hasil\_ui](screenshot/Screenshot%202026-05-19%20192452.png)
+
+### Chat Detail Page
+
+![chat\_detail](screenshot/chat_detail.png)
+
+### Tampilan Tambahan
+
+![tambahan](screenshot/tampilan_tambahan.png)
+
+---
+
+## Wireframe
+
+> Tempelkan wireframe pada bagian-bagian berikut.
+
+### Wireframe 1
+
+![wireframe1](wireframe/Screenshot%202026-05-19%20191601.png)
+
+### Wireframe 2
+
+![wireframe2](wireframe/wireframe2.png)
+
+### Wireframe 3
+
+![wireframe3](wireframe/wireframe3.png)
+
+---
+
+## Kesulitan yang ditemui
+
+Kesulitan yang saya alami adalah saat mengatur struktur project agar tetap rapi karena aplikasi memiliki banyak halaman dan custom widget. Selain itu, saya juga mengalami kendala saat membuat layout responsif dan navigasi antar halaman.
+
+### Solusi
+
+Saya mengatasinya dengan:
+
+* Memisahkan folder project menjadi `models`, `pages`, `widgets`, dan `utils` agar kode lebih terstruktur.
+* Menggunakan widget seperti `Expanded`, `Padding`, `SizedBox`, dan `MediaQuery` agar tampilan tetap responsif.
+* Menggunakan `Navigator` dan `MaterialPageRoute` untuk perpindahan antar halaman dengan lebih mudah.
